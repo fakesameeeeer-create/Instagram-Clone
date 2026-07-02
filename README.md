@@ -1,4 +1,4 @@
-# Pixelgram — Instagram-style Clone (MERN)
+#Instagram-style Clone (MERN)
 
 A full-stack Instagram clone built for a final year project using MongoDB, Express, React, and Node.js.
 
