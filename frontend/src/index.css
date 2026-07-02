@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fafafa;
+  color: #262626;
+}
+
+.btn-primary {
+  @apply bg-accent text-white font-semibold rounded-lg py-1.5 px-4 text-sm disabled:opacity-40 disabled:cursor-not-allowed hover:bg-blue-600 transition-colors;
+}
+
+.btn-outline {
+  @apply border border-line rounded-lg py-1 px-4 text-sm font-semibold hover:bg-gray-50 transition-colors;
+}
+
+.input {
+  @apply w-full border border-line rounded bg-gray-50 px-3 py-2 text-sm focus:outline-none focus:border-gray-400;
+}
+
+.card {
+  @apply bg-white border border-line rounded-lg;
+}
